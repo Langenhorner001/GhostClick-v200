@@ -1,0 +1,8 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "-5i2LPqJ_H1_iBr3qj9_Y"
+uri = "file://GhostClick-v2.0.0.zip"
+type = "unspecified"
+title = "GhostClick v2.0.0 — Updated ZIP (setup.sh fixed)"

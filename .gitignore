@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+
+# Logs (generated at runtime)
+logs/*.log
+
+# Debug screenshots (generated at runtime)
+debug/*.png
+debug/*.jpg
+
+# OpenCV templates (user-generated per machine)
+templates/*.png
+templates/*.jpg
+
+# Environment config
+.env
+
+# PyInstaller
+*.spec
+
+# IDE
+.idea/
+.vscode/*
+!.vscode/settings.json
+*.sublime-workspace
+
+# System
+.DS_Store
+Thumbs.db
+
+# Replit internals
+.cache/
+.local/
+.upm/
+uv.lock
